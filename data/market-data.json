@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-24T18:26:09.065655+00:00",
+  "lastUpdated": "2026-12-24T23:22:01.160887+00:00",
   "commodities": {
     "ZC=F": {
       "name": "Corn",
       "exchange": "CBOT",
       "unit": "/bu",
-      "currentPrice": 4.46,
-      "prevClose": 4.47,
-      "change": -0.01,
-      "pct": -0.22,
+      "currentPrice": 4.4575,
+      "prevClose": 4.4575,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -50,7 +50,7 @@
         },
         {
           "t": 1798124100,
-          "c": 4.475,
+          "c": 4.4725,
           "o": 4.4775,
           "h": 4.48,
           "l": 4.4725
@@ -100,7 +100,7 @@
         {
           "t": 1798126200,
           "c": 4.48,
-          "o": 4.48,
+          "o": 4.4775,
           "h": 4.485,
           "l": 4.4775
         },
@@ -309,7 +309,7 @@
         },
         {
           "t": 1798135200,
-          "c": 4.46,
+          "c": 4.4575,
           "o": 4.46,
           "h": 4.465,
           "l": 4.4575
@@ -381,7 +381,7 @@
         },
         {
           "t": 1798135499,
-          "c": 4.46,
+          "c": 4.4575,
           "o": 4.48,
           "h": 4.4875,
           "l": 4.455
@@ -392,17 +392,17 @@
       "name": "Soybeans",
       "exchange": "CBOT",
       "unit": "/bu",
-      "currentPrice": 12.76,
-      "prevClose": 12.8425,
-      "change": -0.0825,
-      "pct": -0.64,
+      "currentPrice": 12.765,
+      "prevClose": 12.765,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
       "dailyPairs": [
         {
           "t": 1798122600,
-          "c": 12.82,
+          "c": 12.8225,
           "o": 12.805,
           "h": 12.8275,
           "l": 12.785
@@ -410,7 +410,7 @@
         {
           "t": 1798122900,
           "c": 12.84,
-          "o": 12.8225,
+          "o": 12.82,
           "h": 12.85,
           "l": 12.8125
         },
@@ -640,7 +640,7 @@
         },
         {
           "t": 1798132800,
-          "c": 12.82,
+          "c": 12.8225,
           "o": 12.8225,
           "h": 12.8225,
           "l": 12.8175
@@ -676,7 +676,7 @@
         {
           "t": 1798134300,
           "c": 12.7925,
-          "o": 12.8075,
+          "o": 12.805,
           "h": 12.8075,
           "l": 12.7875
         },
@@ -696,8 +696,8 @@
         },
         {
           "t": 1798135200,
-          "c": 12.76,
-          "o": 12.7625,
+          "c": 12.765,
+          "o": 12.765,
           "h": 12.775,
           "l": 12.7575
         }
@@ -768,7 +768,7 @@
         },
         {
           "t": 1798135499,
-          "c": 12.76,
+          "c": 12.765,
           "o": 12.88,
           "h": 12.89,
           "l": 12.7575
@@ -779,10 +779,10 @@
       "name": "Soft Wht Wheat",
       "exchange": "CBOT",
       "unit": "/bu",
-      "currentPrice": 5.4975,
-      "prevClose": 5.5325,
-      "change": -0.035,
-      "pct": -0.63,
+      "currentPrice": 5.5025,
+      "prevClose": 5.5025,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -790,14 +790,14 @@
         {
           "t": 1798122600,
           "c": 5.515,
-          "o": 5.515,
+          "o": 5.5175,
           "h": 5.5175,
           "l": 5.4925
         },
         {
           "t": 1798122900,
-          "c": 5.525,
-          "o": 5.5175,
+          "c": 5.5225,
+          "o": 5.52,
           "h": 5.5275,
           "l": 5.515
         },
@@ -881,7 +881,7 @@
         {
           "t": 1798126500,
           "c": 5.5225,
-          "o": 5.5225,
+          "o": 5.525,
           "h": 5.5275,
           "l": 5.5225
         },
@@ -937,7 +937,7 @@
         {
           "t": 1798128900,
           "c": 5.53,
-          "o": 5.52,
+          "o": 5.5175,
           "h": 5.5325,
           "l": 5.5175
         },
@@ -1021,7 +1021,7 @@
         {
           "t": 1798132500,
           "c": 5.5125,
-          "o": 5.51,
+          "o": 5.5125,
           "h": 5.5125,
           "l": 5.51
         },
@@ -1077,13 +1077,13 @@
         {
           "t": 1798134900,
           "c": 5.5075,
-          "o": 5.5075,
+          "o": 5.51,
           "h": 5.51,
           "l": 5.4975
         },
         {
           "t": 1798135200,
-          "c": 5.4975,
+          "c": 5.5025,
           "o": 5.5075,
           "h": 5.5075,
           "l": 5.495
@@ -1155,9 +1155,9 @@
         },
         {
           "t": 1798135499,
-          "c": 5.4975,
+          "c": 5.5025,
           "o": 5.55,
-          "h": 5.5525,
+          "h": 5.5575,
           "l": 5.4925
         }
       ]
@@ -1166,10 +1166,10 @@
       "name": "Hard Red Wheat",
       "exchange": "KCBT",
       "unit": "/bu",
-      "currentPrice": 5.915,
-      "prevClose": 5.9725,
-      "change": -0.0575,
-      "pct": -0.96,
+      "currentPrice": 5.91,
+      "prevClose": 5.91,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -1177,13 +1177,13 @@
         {
           "t": 1798122600,
           "c": 5.9425,
-          "o": 5.955,
+          "o": 5.9375,
           "h": 5.955,
           "l": 5.925
         },
         {
           "t": 1798122900,
-          "c": 5.955,
+          "c": 5.95,
           "o": 5.945,
           "h": 5.9575,
           "l": 5.94
@@ -1233,7 +1233,7 @@
         {
           "t": 1798125000,
           "c": 5.965,
-          "o": 5.9675,
+          "o": 5.965,
           "h": 5.9675,
           "l": 5.9575
         },
@@ -1436,7 +1436,7 @@
         {
           "t": 1798133700,
           "c": 5.9425,
-          "o": 5.9475,
+          "o": 5.95,
           "h": 5.955,
           "l": 5.9425
         },
@@ -1470,7 +1470,7 @@
         },
         {
           "t": 1798135200,
-          "c": 5.915,
+          "c": 5.91,
           "o": 5.915,
           "h": 5.92,
           "l": 5.91
@@ -1542,7 +1542,7 @@
         },
         {
           "t": 1798135497,
-          "c": 5.915,
+          "c": 5.91,
           "o": 5.975,
           "h": 5.995,
           "l": 5.905
@@ -1554,9 +1554,9 @@
       "exchange": "CME",
       "unit": "/cwt",
       "currentPrice": 226.725,
-      "prevClose": 224.325,
-      "change": 2.4,
-      "pct": 1.07,
+      "prevClose": 226.725,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -1605,7 +1605,7 @@
         },
         {
           "t": 1798124400,
-          "c": 222.4,
+          "c": 222.275,
           "o": 222.35,
           "h": 222.5,
           "l": 222.275
@@ -1753,7 +1753,7 @@
         {
           "t": 1798131600,
           "c": 227.05,
-          "o": 227.125,
+          "o": 227.1,
           "h": 227.125,
           "l": 227.05
         },
@@ -1816,7 +1816,7 @@
         {
           "t": 1798134300,
           "c": 226.85,
-          "o": 226.725,
+          "o": 226.75,
           "h": 226.875,
           "l": 226.7
         },
@@ -1830,13 +1830,13 @@
         {
           "t": 1798134900,
           "c": 226.7,
-          "o": 226.8,
+          "o": 226.775,
           "h": 226.85,
           "l": 226.65
         },
         {
           "t": 1798135200,
-          "c": 226.7,
+          "c": 226.725,
           "o": 226.7,
           "h": 226.775,
           "l": 226.65
@@ -1920,9 +1920,9 @@
       "exchange": "CME",
       "unit": "/cwt",
       "currentPrice": 58.95,
-      "prevClose": 60.1,
-      "change": -1.15,
-      "pct": -1.91,
+      "prevClose": 58.95,
+      "change": 0.0,
+      "pct": 0.0,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -1965,7 +1965,7 @@
         {
           "t": 1798124100,
           "c": 59.025,
-          "o": 59.05,
+          "o": 59.075,
           "h": 59.125,
           "l": 58.975
         },
@@ -2020,7 +2020,7 @@
         },
         {
           "t": 1798126500,
-          "c": 59.725,
+          "c": 59.7,
           "o": 59.7,
           "h": 59.725,
           "l": 59.525
@@ -2049,14 +2049,14 @@
         {
           "t": 1798127700,
           "c": 59.825,
-          "o": 59.85,
+          "o": 59.825,
           "h": 59.9,
           "l": 59.7
         },
         {
           "t": 1798128000,
           "c": 59.6,
-          "o": 59.775,
+          "o": 59.8,
           "h": 59.8,
           "l": 59.55
         },
@@ -2132,7 +2132,7 @@
         },
         {
           "t": 1798131300,
-          "c": 59.35,
+          "c": 59.375,
           "o": 59.575,
           "h": 59.625,
           "l": 59.3
@@ -2140,14 +2140,14 @@
         {
           "t": 1798131600,
           "c": 59.25,
-          "o": 59.425,
+          "o": 59.45,
           "h": 59.475,
           "l": 59.25
         },
         {
           "t": 1798131900,
           "c": 59.3,
-          "o": 59.25,
+          "o": 59.2,
           "h": 59.3,
           "l": 59.175
         },
@@ -2203,7 +2203,7 @@
         {
           "t": 1798134300,
           "c": 59.175,
-          "o": 59.1,
+          "o": 59.075,
           "h": 59.225,
           "l": 59.075
         },
@@ -2216,7 +2216,7 @@
         },
         {
           "t": 1798134900,
-          "c": 58.925,
+          "c": 58.9,
           "o": 59.125,
           "h": 59.25,
           "l": 58.875
@@ -2224,7 +2224,7 @@
         {
           "t": 1798135200,
           "c": 58.95,
-          "o": 59.025,
+          "o": 58.975,
           "h": 59.05,
           "l": 58.875
         }
@@ -2307,10 +2307,10 @@
     "DE": {
       "name": "Deere & Co",
       "exchange": "NYSE",
-      "currentPrice": 641.615,
+      "currentPrice": 641.24,
       "prevClose": 638.08,
-      "change": 3.535,
-      "pct": 0.55,
+      "change": 3.16,
+      "pct": 0.5,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -2366,7 +2366,7 @@
         },
         {
           "t": 1798124700,
-          "o": 639.3473,
+          "o": 639.57,
           "h": 639.675,
           "l": 638.99,
           "c": 639.425
@@ -2457,7 +2457,7 @@
         },
         {
           "t": 1798128600,
-          "o": 640.07,
+          "o": 640.06,
           "h": 641.625,
           "l": 639.74,
           "c": 641.03
@@ -2471,14 +2471,14 @@
         },
         {
           "t": 1798129200,
-          "o": 641.23,
+          "o": 641.2299,
           "h": 641.665,
           "l": 641.2299,
           "c": 641.665
         },
         {
           "t": 1798129500,
-          "o": 641.675,
+          "o": 641.708,
           "h": 642.05,
           "l": 641.32,
           "c": 642.05
@@ -2541,7 +2541,7 @@
         },
         {
           "t": 1798132200,
-          "o": 642.28,
+          "o": 642.01,
           "h": 642.28,
           "l": 641.66,
           "c": 642.01
@@ -2592,22 +2592,15 @@
           "t": 1798134300,
           "o": 641.5725,
           "h": 641.98,
-          "l": 641.01,
-          "c": 641.19
+          "l": 641.16,
+          "c": 641.615
         },
         {
-          "t": 1798134600,
-          "o": 640.455,
-          "h": 641.29,
-          "l": 640.34,
-          "c": 640.8
-        },
-        {
-          "t": 1798134900,
-          "o": 640.84,
-          "h": 641.2,
-          "l": 640.255,
-          "c": 640.86
+          "t": 1798135200,
+          "o": 641.24,
+          "h": 641.24,
+          "l": 641.24,
+          "c": 641.24
         }
       ],
       "yearlyPairs": [
@@ -4366,17 +4359,17 @@
           "o": 638.82,
           "h": 644.645,
           "l": 636.595,
-          "c": 641.615
+          "c": 641.24
         }
       ]
     },
     "CNH": {
       "name": "CNH Industrial",
       "exchange": "NYSE",
-      "currentPrice": 12.146,
+      "currentPrice": 12.12,
       "prevClose": 12.07,
-      "change": 0.076,
-      "pct": 0.63,
+      "change": 0.05,
+      "pct": 0.41,
       "marketState": "",
       "error": false,
       "errorMsg": "",
@@ -4658,22 +4651,15 @@
           "t": 1798134300,
           "o": 12.1404,
           "h": 12.15,
-          "l": 12.115,
-          "c": 12.1201
+          "l": 12.14,
+          "c": 12.1459
         },
         {
-          "t": 1798134600,
-          "o": 12.115,
-          "h": 12.125,
-          "l": 12.105,
-          "c": 12.125
-        },
-        {
-          "t": 1798134900,
+          "t": 1798135200,
           "o": 12.12,
-          "h": 12.125,
-          "l": 12.105,
-          "c": 12.115
+          "h": 12.12,
+          "l": 12.12,
+          "c": 12.12
         }
       ],
       "yearlyPairs": [
@@ -6432,31 +6418,31 @@
           "o": 12.11,
           "h": 12.22,
           "l": 11.985,
-          "c": 12.1459
+          "c": 12.12
         }
       ]
     },
     "AGCO": {
       "name": "AGCO Corp",
       "exchange": "NYSE",
-      "currentPrice": 100.145,
+      "currentPrice": 100.16,
       "prevClose": 98.91,
-      "change": 1.235,
-      "pct": 1.25,
+      "change": 1.25,
+      "pct": 1.26,
       "marketState": "",
       "error": false,
       "errorMsg": "",
       "dailyPairs": [
         {
           "t": 1798122600,
-          "o": 99.15,
+          "o": 99.01,
           "h": 99.455,
           "l": 98.62,
           "c": 98.62
         },
         {
           "t": 1798122900,
-          "o": 99.27,
+          "o": 99.28,
           "h": 99.28,
           "l": 99.27,
           "c": 99.28
@@ -6491,7 +6477,7 @@
         },
         {
           "t": 1798124400,
-          "o": 99.77,
+          "o": 99.78,
           "h": 99.78,
           "l": 99.57,
           "c": 99.57
@@ -6589,7 +6575,7 @@
         },
         {
           "t": 1798128900,
-          "o": 99.87,
+          "o": 99.86,
           "h": 99.87,
           "l": 99.78,
           "c": 99.78
@@ -6673,7 +6659,7 @@
         },
         {
           "t": 1798132500,
-          "o": 100.305,
+          "o": 100.31,
           "h": 100.48,
           "l": 100.3,
           "c": 100.48
@@ -6716,23 +6702,16 @@
         {
           "t": 1798134300,
           "o": 100.09,
-          "h": 100.3,
-          "l": 100.015,
-          "c": 100.015
+          "h": 100.145,
+          "l": 100.09,
+          "c": 100.145
         },
         {
-          "t": 1798134600,
-          "o": 100.12,
-          "h": 100.12,
-          "l": 99.92,
-          "c": 100.025
-        },
-        {
-          "t": 1798134900,
-          "o": 100.02,
-          "h": 100.18,
-          "l": 99.92,
-          "c": 100.18
+          "t": 1798135200,
+          "o": 100.16,
+          "h": 100.16,
+          "l": 100.16,
+          "c": 100.16
         }
       ],
       "yearlyPairs": [
@@ -8489,9 +8468,9 @@
         {
           "t": 1798122600,
           "o": 99.15,
-          "h": 100.59,
+          "h": 100.57,
           "l": 98.62,
-          "c": 100.145
+          "c": 100.16
         }
       ]
     },
@@ -10435,86 +10414,86 @@
     "fredUrl": "https://fred.stlouisfed.org/series/WPU011306",
     "data": [
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-11-01",
         "value": "153.588"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-10-01",
         "value": "138.12"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-09-01",
         "value": "136.138"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-08-01",
         "value": "125.865"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-07-01",
         "value": "105.444"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-06-01",
         "value": "87.259"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-05-01",
         "value": "67.587"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-04-01",
         "value": "82.908"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-03-01",
         "value": "82.524"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-02-01",
         "value": "77.244"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2026-01-01",
         "value": "80.534"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2025-12-01",
         "value": "83.761"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2025-11-01",
         "value": "83.664"
       },
       {
-        "realtime_start": "2026-12-21",
-        "realtime_end": "2026-12-21",
+        "realtime_start": "2026-12-17",
+        "realtime_end": "2026-12-17",
         "date": "2025-10-01",
         "value": "83.859"
       }
@@ -10526,32 +10505,32 @@
     "fredUrl": "https://fred.stlouisfed.org/series/PBARLUSDA",
     "data": [
       {
-        "realtime_start": "2026-11-24",
-        "realtime_end": "2026-11-24",
+        "realtime_start": "2026-11-30",
+        "realtime_end": "2026-11-30",
         "date": "2025-01-01",
         "value": "115.3626581774428"
       },
       {
-        "realtime_start": "2026-11-24",
-        "realtime_end": "2026-11-24",
+        "realtime_start": "2026-11-30",
+        "realtime_end": "2026-11-30",
         "date": "2024-01-01",
         "value": "136.1472368105689"
       },
       {
-        "realtime_start": "2026-11-24",
-        "realtime_end": "2026-11-24",
+        "realtime_start": "2026-11-30",
+        "realtime_end": "2026-11-30",
         "date": "2023-01-01",
         "value": "166.9144398520082"
       },
       {
-        "realtime_start": "2026-11-24",
-        "realtime_end": "2026-11-24",
+        "realtime_start": "2026-11-30",
+        "realtime_end": "2026-11-30",
         "date": "2022-01-01",
         "value": "225.2107703799052"
       },
       {
-        "realtime_start": "2026-11-24",
-        "realtime_end": "2026-11-24",
+        "realtime_start": "2026-11-30",
+        "realtime_end": "2026-11-30",
         "date": "2021-01-01",
         "value": "178.0853437642586"
       }
@@ -10563,218 +10542,218 @@
       "seriesId": "WPU0652013A",
       "data": [
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-11-01",
           "value": "151.742"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-10-01",
           "value": "151.702"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-09-01",
           "value": "146.567"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-08-01",
           "value": "146.429"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-07-01",
           "value": "160.019"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-06-01",
           "value": "177.305"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-05-01",
           "value": "180.077"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-04-01",
           "value": "162.583"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-03-01",
           "value": "147.267"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-02-01",
           "value": "141.101"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-01-01",
           "value": "137.189"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-12-01",
           "value": "132.018"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-11-01",
           "value": "129.519"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-10-01",
           "value": "122.705"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-09-01",
           "value": "119.121"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-08-01",
           "value": "116.680"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-07-01",
           "value": "115.698"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-06-01",
           "value": "116.276"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-05-01",
           "value": "120.013"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-04-01",
           "value": "114.335"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-03-01",
           "value": "113.556"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-02-01",
           "value": "108.800"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-01-01",
           "value": "107.894"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-12-01",
           "value": "110.668"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-11-01",
           "value": "101.361"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-10-01",
           "value": "102.044"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-09-01",
           "value": "98.093"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-08-01",
           "value": "98.885"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-07-01",
           "value": "100.861"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-06-01",
           "value": "102.017"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-05-01",
           "value": "106.809"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-04-01",
           "value": "108.219"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-03-01",
           "value": "106.946"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-02-01",
           "value": "102.536"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-01-01",
           "value": "109.887"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2023-12-01",
           "value": "114.088"
         }
@@ -10785,218 +10764,218 @@
       "seriesId": "PCU325312325312",
       "data": [
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-11-01",
           "value": "584.45"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-10-01",
           "value": "583.789"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-09-01",
           "value": "584.232"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-08-01",
           "value": "582.574"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-07-01",
           "value": "579.408"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-06-01",
           "value": "587.666"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-05-01",
           "value": "582.022"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-04-01",
           "value": "566.068"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-03-01",
           "value": "534.894"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-02-01",
           "value": "522.160"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2026-01-01",
           "value": "517.539"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-12-01",
           "value": "518.223"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-11-01",
           "value": "555.099"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-10-01",
           "value": "560.768"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-09-01",
           "value": "565.078"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-08-01",
           "value": "560.836"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-07-01",
           "value": "544.804"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-06-01",
           "value": "533.789"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-05-01",
           "value": "512.105"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-04-01",
           "value": "505.963"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-03-01",
           "value": "501.302"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-02-01",
           "value": "492.003"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2025-01-01",
           "value": "487.913"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-12-01",
           "value": "483.698"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-11-01",
           "value": "484.194"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-10-01",
           "value": "479.385"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-09-01",
           "value": "477.065"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-08-01",
           "value": "467.850"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-07-01",
           "value": "467.649"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-06-01",
           "value": "475.983"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-05-01",
           "value": "476.186"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-04-01",
           "value": "488.017"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-03-01",
           "value": "490.394"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-02-01",
           "value": "483.066"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2024-01-01",
           "value": "475.011"
         },
         {
-          "realtime_start": "2026-12-16",
-          "realtime_end": "2026-12-16",
+          "realtime_start": "2026-12-17",
+          "realtime_end": "2026-12-17",
           "date": "2023-12-01",
           "value": "465.380"
         }
@@ -11007,218 +10986,218 @@
       "seriesId": "WPU0652",
       "data": [
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-11-01",
           "value": "417.276"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-10-01",
           "value": "416.899"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-09-01",
           "value": "410.267"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-08-01",
           "value": "409.283"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-07-01",
           "value": "425.102"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-06-01",
           "value": "450.004"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-05-01",
           "value": "449.244"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-04-01",
           "value": "420.303"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-03-01",
           "value": "385.035"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-02-01",
           "value": "374.407"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2026-01-01",
           "value": "366.512"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-12-01",
           "value": "360.262"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-11-01",
           "value": "375.041"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-10-01",
           "value": "369.216"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-09-01",
           "value": "366.752"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-08-01",
           "value": "361.505"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-07-01",
           "value": "352.445"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-06-01",
           "value": "347.816"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-05-01",
           "value": "342.666"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-04-01",
           "value": "332.751"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-03-01",
           "value": "329.592"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-02-01",
           "value": "318.974"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2025-01-01",
           "value": "315.788"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-12-01",
           "value": "318.210"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-11-01",
           "value": "306.530"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-10-01",
           "value": "304.982"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-09-01",
           "value": "298.823"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-08-01",
           "value": "295.306"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-07-01",
           "value": "297.686"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-06-01",
           "value": "303.453"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-05-01",
           "value": "308.199"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-04-01",
           "value": "317.892"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-03-01",
           "value": "317.829"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-02-01",
           "value": "308.614"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2024-01-01",
           "value": "313.687"
         },
         {
-          "realtime_start": "2026-12-21",
-          "realtime_end": "2026-12-21",
+          "realtime_start": "2026-12-22",
+          "realtime_end": "2026-12-22",
           "date": "2023-12-01",
           "value": "314.204"
         }
